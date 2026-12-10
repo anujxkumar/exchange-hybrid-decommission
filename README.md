@@ -3,6 +3,16 @@
 > **Use this when:** almost every mailbox is in Exchange Online, a single on-prem Exchange server remains only "for management", and AD remains the identity source (Entra Connect sync).
 > **Platforms:** Exchange 2016/2019 on Windows Server, Exchange Online, Entra Connect Sync (current version)  ·  **Effort:** 1–3 days spread over ~1 week  ·  **Risk:** High if rushed
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  A["Mailboxes all<br/>in Exchange Online"] --> B["Repoint MX, Autodiscover,<br/>SMTP relay"]
+  B --> C["Remove hybrid<br/>connectors"]
+  C --> D["Management tools<br/>only server"]
+  D --> E["Shut down last<br/>Exchange server"]
+```
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
