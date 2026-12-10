@@ -3,6 +3,13 @@
 > **Use this when:** almost every mailbox is in Exchange Online, a single on-prem Exchange server remains only "for management", and AD remains the identity source (Entra Connect sync).
 > **Platforms:** Exchange 2016/2019 on Windows Server, Exchange Online, Entra Connect Sync (current version)  ·  **Effort:** 1–3 days spread over ~1 week  ·  **Risk:** High if rushed
 
+> [!NOTE]
+> **In plain words:** After moving email to Microsoft 365, many companies keep one old Exchange server running "just for management". This guide shows how to switch that last server off safely, using a newer Microsoft method that lets you manage mailbox settings in the cloud while user accounts still come from the office directory.
+>
+> **Who it helps:** Organisations whose mailboxes are already in Exchange Online.  
+> **What you end up with:** No Exchange servers left on site, and mailboxes managed online.  
+> **Real-world size:** 1–3 days spread over about a week. Rushing it is the main risk.
+
 **At a glance**
 
 ```mermaid
