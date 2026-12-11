@@ -187,6 +187,15 @@ Points identified while building the runbook (check each one in your environment
 
 ---
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **Can I remove the last on-premises Exchange server after moving to Exchange Online?**: Yes, with Exchange Management Tools for recipient management.
+- **Manage Exchange recipients without an Exchange server**: Management Tools and the recipient management PowerShell.
+- **SMTP relay for printers and apps after removing Exchange**: Relay options.
+- **Exchange uninstall blocked because databases still contain mailboxes**: Arbitration, system and leftover mailboxes.
+
 ## References
 **Microsoft Learn**
 - [Decommission on-premises Exchange servers](https://learn.microsoft.com/exchange/decommission-on-premises-exchange)
